@@ -1,61 +1,59 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+**📌 Тестовое задание для кандидата уровня Middle (PHP Laravel)**
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Цель:**
 
-## About Laravel
+Оценить навыки проектирования алгоритмов, умение решать задачи с использованием современных инструментов (включая AI), а также осознанность в вопросах этичного и безопасного их применения в рабочих условиях.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**🔧 Задание:**
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+1. **Придумайте самостоятельно небольшую алгоритмическую задачу.**
+2. **Реализуйте решение задачи на языке PHP с использованием Laravel (версии 9 и выше), при необходимости применяя AI-инструменты (например, ChatGPT, GitHub Copilot и т.п.).**
+3. **Подготовьте и предоставьте следующие материалы:**
+    - 📘 **Формулировку задачи**, которую вы придумали.
+    - 💻 **Исходный код решения** (Laravel controller, сервис или консольная команда).
+    - 🌐 **Ссылка на рабочее решение**, опубликованное на платформе вроде <https://laravelplayground.com> или в публичном репозитории GitHub с пошаговой инструкцией по запуску.
+    - 📝 **Описание процесса выполнения**, в котором отразите:
+        - Почему вы выбрали именно эту задачу.
+        - Как вы подходили к решению.
+        - Как и для чего использовали AI:
+            - Какие запросы/подсказки писали.
+            - Какие части кода были сгенерированы AI.
+            - Что переписали вручную и почему.
+        - Какие трудности возникли и как вы их решали.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**🎯 Пример задачи (для ориентира):**
 
-## Learning Laravel
+**Задача:**
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Реализуйте Laravel-сервис, который принимает массив транзакций (доходов и расходов) и возвращает самый длинный непрерывный подпериод, в котором суммарный баланс равен нулю.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+**Пример входных данных:**
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+php
 
-## Laravel Sponsors
+КопироватьРедактировать
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+$transactions = \[100, -50, -50, 200, -100, -100\];
 
-### Premium Partners
+**Ожидаемый результат:**
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+// Самый длинный подпериод с нулевым балансом: \[100, -50, -50, 200, -100, -100\]
 
-## Contributing
+// Длина: 6
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**Уточнения:**
 
-## Code of Conduct
+- Подпериод — это непрерывная часть массива.
+- Возвращать нужно длину самого длинного подпериода с нулевым балансом.
+- По возможности реализуйте решение с линейной сложностью.
+- Код должен быть оформлен как Laravel-сервис или консольная команда и быть пригодным для unit-тестирования.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**⚠️ Важно:**
 
-## Security Vulnerabilities
+- Мы **допускаем и понимаем** использование AI-инструментов — это часть современных рабочих процессов.
+- Внутри компании существуют **определённые ограничения** на применение таких инструментов (например, нельзя передавать в AI конфиденциальный код, бизнес-логику или данные клиентов).
+- Мы хотим убедиться, что вы **осознанно и ответственно** подходите к использованию AI в рабочем контексте.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**🕒 Срок выполнения:**
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+2–3 рабочих дня с момента получения задания.
