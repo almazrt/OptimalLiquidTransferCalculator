@@ -1,0 +1,2 @@
+Создай команду, которая вызывает сервис /home/almaz/projects/app1/app/Services/LiquidTransferService.php отправляя ему DTO распарсенный с помощью /home/almaz/projects/app1/app/Services/JsonParserService.php
+Путь к JSON файлу принимает из параметра командной строки, если не указано, использует liquid-transfer.example.json
