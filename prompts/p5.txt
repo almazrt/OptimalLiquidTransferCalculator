@@ -1,0 +1,1 @@
+Добавь в /home/almaz/projects/app1/README.md инструкцию по запуску команды /home/almaz/projects/app1/app/Console/Commands/TransferLiquidCommand.php
