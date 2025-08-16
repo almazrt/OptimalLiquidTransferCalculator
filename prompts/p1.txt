@@ -1,1 +1,2 @@
 Создай JSON файл liquid-transfer.example.json который будет хранить входные параметры для будущего сервиса согласно задаче /home/almaz/projects/app1/prompts/task.txt
+Ключи в JSON файле сделай на русском
