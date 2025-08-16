@@ -1,0 +1,3 @@
+Добавь русские комментарии во все файлы в папках:
+/home/almaz/projects/app1/app/Services
+/home/almaz/projects/app1/app/DTOs
